@@ -55,10 +55,10 @@ Language support addition:
 - Using addition expression in 'return' statement.
 
 Requirement for stage3 validation:
-- [ ] Chrysalis can tokenize (or lex) all stage 3 examples in the test suite.
-- [ ] Chrysalis can parse a list of tokens to return an AST.
-- [ ] Using the AST, Chrysalis can generate x86_64 assembly code for stage 3 test files.
-- [ ] No regression - all previous stages tests still pass.
+- [x] Chrysalis can tokenize (or lex) all stage 3 examples in the test suite.
+- [x] Chrysalis can parse a list of tokens to return an AST.
+- [x] Using the AST, Chrysalis can generate x86_64 assembly code for stage 3 test files.
+- [x] No regression - all previous stages tests still pass.
 
 ## Future work
 At the end of a stage, I decide what I want to do next.
