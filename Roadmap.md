@@ -31,14 +31,14 @@ Language support addition:
 - Assigning integer literal to `int` variables.
 - Using `int` variable in `return` statements.
 
-Requirement for stage2 validation:
+Requirements for stage2 validation:
 - [x] Chrysalis can tokenize (or lex) all stage 2 examples in the test suite.
 - [x] Chrysalis can parse a list of tokens to return an AST.
 - [x] The parser is made more general.
 - [x] Using the AST, Chrysalis can generate x86_64 assembly code for stage 2 test files.
 - [x] No regression - all previous stages tests still pass.
 
-## Stage3
+## Stage 3
 At the end of this stage, the compiler should be able to compile a simple program that can add values. These values can either be an integer literal or a variable. (See example below)
 ```
 int main()
@@ -54,12 +54,40 @@ Language support addition:
 - Assigning addition expression to variable.
 - Using addition expression in 'return' statement.
 
-Requirement for stage3 validation:
+Requirements for stage3 validation:
 - [x] Chrysalis can tokenize (or lex) all stage 3 examples in the test suite.
 - [x] Chrysalis can parse a list of tokens to return an AST.
 - [x] Using the AST, Chrysalis can generate x86_64 assembly code for stage 3 test files.
 - [x] No regression - all previous stages tests still pass.
 
+## Stage 4
+At the end of this stage, the compiler should be able to compile a simple program that has multiple functions and can call them. (See example below)
+```
+int add(int a, int b)
+{
+    return a + b;
+}
+
+int main()
+{
+    int retval = add(5, 2);
+
+    return retval;
+}
+```
+Language support addition:
+- Multiple functions within a file.
+- Functions with int parameters.
+- Calling functions.
+- Assigning function return value to a variable.
+- Using a function call in 'return' statement.
+
+Requirements for stage4 validation:
+- [ ] Chrysalis can tokenize (or lex) all stage 4 examples in the test suite.
+- [ ] Chrysalis can parse a list of tokens to return an AST.
+- [ ] Using the AST, Chrysalis can generate x86_64 assembly code for stage 4 test files.
+- [ ] No regression - all previous stages tests still pass.
+
 ## Future work
 At the end of a stage, I decide what I want to do next.
-The features coming after Stage 3 are yet to be decided.
+The features coming after Stage 4 are yet to be decided.
